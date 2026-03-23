@@ -1,0 +1,42 @@
+main{
+    padding-top: 10px;
+}
+img{
+    height: 400px;
+    width: 300px;
+    border-radius: 400px;
+}
+.about-main{
+    display: flex;
+    background-color: black;
+    border-radius: 30px;
+    width: 100%;
+    height: 500px;
+    align-items: center;
+    justify-content: center;
+}
+.box{
+    padding: 20px;
+    display: inline;
+}
+h2{
+    color: orange;
+}
+p{
+    color: orange;
+}
+a{
+    color: orange;
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+.container{
+    justify-content: center;
+    align-items: center;
+    background-color: orange;
+    border-radius: 30px;
+    padding: 30px;
+    padding-top: 70px;
+}

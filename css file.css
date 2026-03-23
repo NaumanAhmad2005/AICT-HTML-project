@@ -1,0 +1,55 @@
+h1{
+    text-align: center;
+    color: orange;
+}
+.hub{
+    padding-left: 5px;
+    padding-right: 5px;
+    background-color:orange; 
+    border-radius: 5px; 
+    color: black;
+}
+.nav ul{
+    list-style-type: none;
+    background-color: rgb(91, 91, 91);
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    border-radius: 30px;
+}
+.nav a{
+    color: white;
+    text-decoration: none;
+    padding: 25px;
+    display: block;
+    text-align: center;
+}
+.nav a:hover{
+    color: black;
+}
+.nav li{
+    float: left ;
+    align-items: center;
+}
+.nav li.log{
+    float: right;
+    align-items: center;
+}
+body{
+    margin: 0px;
+}
+.box{
+    display: flex;
+    margin-top: 24px;
+    color: white;
+    /* background-color: aliceblue; */
+}
+.searchbox{
+    width: auto;
+    border: 2px solid black;
+    border-radius: 40px;
+    font-size: 16px;
+}
+.box input::placeholder{
+    padding: 10px;
+}

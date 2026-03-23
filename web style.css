@@ -1,0 +1,15 @@
+img{
+    height: 200px;
+}
+.error{
+    display: flex;
+    justify-content: center;
+}
+p{
+    padding-top: 100px;
+    text-align: center;
+    color: orange;
+}
+a{
+    color: orange;
+}

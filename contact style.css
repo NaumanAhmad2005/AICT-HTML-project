@@ -1,0 +1,85 @@
+main{
+    padding-top: 10px;
+}
+.external{
+    background-color: orange;
+    color: black;
+    border-radius: 30px;
+    height: 620px;
+    padding-top: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.external h2{
+    text-align: center;
+    color: black;
+}
+.internal{
+    display: flex;
+    background-color: black;
+    height: 175px;
+    width: auto;
+    height: 450px;
+    padding-top: 50px;
+    justify-content: center;
+    border-radius: 30px;
+}
+.temp{
+    display: flex;
+    /* flex-direction: row-reverse; */
+    height: auto;
+    /* background-color: aliceblue; */
+}
+.info{
+    border-radius: 30px;
+    background-color: rgb(58, 54, 54);
+    width: 250px;
+    height: 420px;
+    margin-inline: 30px;
+    justify-content: center;
+}
+.image{
+    padding-top: 25px;
+    padding-left: 50px;
+    padding-right: 30px;
+}
+img{
+    height: 150px;
+    border-radius: 30px;
+}
+.text{
+    color: orange;
+    text-decoration: none;
+    /* background-color: aliceblue; */
+    justify-content: center;
+    align-items: center;
+}
+.text h1{
+    color: orange;
+    text-decoration-line: underline;
+}
+.text p{
+    padding-left: 20px;
+}
+.text li{
+    list-style-type: none;
+    padding-left: 0px;
+}
+a{
+    text-decoration: none;
+    color: orange;
+}
+a:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.btn{
+    background: Orange;
+    border-radius: 30px;
+    height: 30px;
+    width: 150px;
+    margin-left: 50px;
+}
+.btn span{
+    color: black;
+}

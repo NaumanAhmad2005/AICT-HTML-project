@@ -1,0 +1,76 @@
+main{
+    padding-top: 10px;
+}
+.wrapper{
+    background-color: orange;
+    height: auto;
+    width: auto;
+    border-radius: 30px;
+    padding: 30px;
+}
+.wrapper .hub{
+    background-color:black; 
+    color: orange;
+}
+.container{
+    /* background-color: blue; */
+    background-color: black;
+    border-radius: 30px;
+    padding: 30px;
+    justify-content: center;
+    color: orange;
+}
+h2{
+    text-align: Center;
+}
+.external{
+    display: flex;
+    justify-content: center;
+    height: 200px;
+    color: orange;
+    background-color: black;
+    border-radius: 30px;
+    padding: 30px;
+}
+.internal{
+    height: 175px;
+    display: flex;
+    width: 500px;
+    padding: 20px;
+    border-radius: 30px;
+    text-align: ;
+    border: solid orange;
+
+}
+.internal img{
+    height: 100px;
+    border-radius: 30px;
+}
+.internal h1{
+    text-align: left;
+}
+.dtbox{
+    /* background-color: blue; */
+    padding-left: 10px;
+    padding-top: 0px;
+}
+.btn{
+    width: 300px;
+    height: 50px;
+    align-items: center;
+    padding: 5px;
+    background-color: orange;
+    color: black;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.logo{
+    padding-top: 40px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.container h1{
+    text-align: left;
+}
